@@ -1,0 +1,106 @@
+
+PERSONAL MINI-TOOLKIT
+WEEK 8 FINAL PROJECT PLAN
+
+1. PROJECT TITLE
+
+Personal Mini-Toolkit
+
+2. PROJECT PURPOSE
+
+The purpose of this project is to develop a menu-driven
+Python program that provides users with useful everyday
+tools in one application.
+
+3. TOOLS AND THEIR FUNCTIONS
+
+TOOL 1: SIMPLE CALCULATOR
+
+This tool allows users to perform addition, subtraction,
+multiplication, and division using two numbers.
+
+Concepts:
+- Variables
+- User input and output
+- Conditionals
+- F-strings
+- Error handling
+
+TOOL 2: TO-DO LIST
+
+This tool allows users to add, view, and remove tasks
+using a Python list.
+
+Concepts:
+- Lists
+- While loops
+- For loops
+- Conditionals
+- F-strings
+
+TOOL 3: SHOPPING LIST
+
+This tool allows users to add and display shopping items
+while the program is running.
+
+Concepts:
+- Lists
+- For loops
+- Conditionals
+- User input and output
+- F-strings
+
+TOOL 4: NUMBER CHECKER
+
+This tool allows users to enter a number and determine
+whether it is even or odd.
+
+Concepts:
+- Variables
+- User input
+- If and else statements
+- Arithmetic operators
+- F-strings
+- Error handling
+
+4. EXACT MAIN MENU TEXT
+
+========================================
+        PERSONAL MINI-TOOLKIT
+========================================
+
+Welcome! Choose a tool from the menu.
+
+1. Simple Calculator
+2. To-Do List
+3. Shopping List
+4. Number Checker
+5. Quit
+
+Enter your choice (1-5):
+
+5. PROGRAM FLOW
+
+- Display a welcome message.
+- Display the main menu.
+- Ask the user to select a tool.
+- Use if, elif and else to process the selection.
+- Run the selected tool.
+- Return to the main menu after each tool.
+- Display a friendly goodbye when the user chooses Quit.
+- Handle invalid choices without crashing.
+
+6. EXPECTED OUTCOME
+
+The program should provide four working tools.
+It should use lists, loops, conditionals, variables,
+input, output and f-strings.
+
+The program should be easy to use and should handle
+unexpected input without crashing.
+
+7. CONCLUSION
+
+This project will demonstrate my understanding of
+Python programming and my ability to develop a useful
+application using the concepts learned during the course.
