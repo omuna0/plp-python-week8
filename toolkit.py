@@ -1,18 +1,9 @@
-
-# ==========================================
-# PERSONAL MINI-TOOLKIT
-# PLP PYTHON WEEK 8 FINAL PROJECT
-# ==========================================
-
-# Lists to store information during the program
 tasks = []
 shopping_items = []
 
 
-# TOOL 1: SIMPLE CALCULATOR
-# Performs basic mathematical calculations.
 def calculator():
-    print("\n===== SIMPLE CALCULATOR =====")
+    print("SIMPLE CALCULATOR")
 
     try:
         num1 = float(input("Enter the first number: "))
@@ -52,12 +43,11 @@ def calculator():
         print("Invalid input! Please enter numbers only.")
 
 
-# TOOL 2: TO-DO LIST
-# Allows users to add, view and remove tasks.
+
 def todo_list():
 
     while True:
-        print("\n===== TO-DO LIST =====")
+        print("TO-DO LIST")
         print("1. Add a task")
         print("2. View tasks")
         print("3. Remove a task")
@@ -111,12 +101,10 @@ def todo_list():
             print("Invalid choice. Please select between 1 and 4.")
 
 
-# TOOL 3: SHOPPING LIST
-# Allows users to add and view shopping items.
 def shopping_list():
 
     while True:
-        print("\n===== SHOPPING LIST =====")
+        print("SHOPPING LIST")
         print("1. Add shopping item")
         print("2. View shopping list")
         print("3. Return to main menu")
@@ -149,11 +137,9 @@ def shopping_list():
             print("Invalid choice. Please select between 1 and 3.")
 
 
-# TOOL 4: NUMBER CHECKER
-# Determines whether a whole number is even or odd.
 def number_checker():
 
-    print("\n===== NUMBER CHECKER =====")
+    print("NUMBER CHECKER")
 
     try:
         number = int(input("Enter a whole number: "))
@@ -167,8 +153,6 @@ def number_checker():
         print("Invalid input! Please enter a whole number.")
 
 
-# MAIN MENU
-# Displays the available tools and controls the program.
 def main():
 
     print("=" * 40)
@@ -179,13 +163,13 @@ def main():
     # Repeat the menu until the user chooses to quit.
     while True:
 
-        print("\n========== MAIN MENU ==========")
+        print("MAIN MENU")
         print("1. Simple Calculator")
         print("2. To-Do List")
         print("3. Shopping List")
         print("4. Number Checker")
         print("5. Quit")
-        print("===============================")
+        print("=======")
 
         choice = input("Enter your choice (1-5): ").strip()
 
@@ -211,6 +195,6 @@ def main():
             print("Please choose a number between 1 and 5.")
 
 
-# Start the program
+
 if __name__ == "__main__":
     main()
